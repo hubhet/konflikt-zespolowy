@@ -1,2 +1,5 @@
 ﻿Tekst początkowy
+HEAD
 Linia dodana przez studenta B
+Linia dodana przez studenta A
+dc1ab67bdf96057a7ac618d9ec3fae22bb87020b
